@@ -1,0 +1,33 @@
+<svg width="900" height="560" viewBox="0 0 900 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="560" rx="36" fill="#0B1816"/>
+  <path d="M0 99H900M0 213H900M0 327H900M0 441H900M150 0V560M306 0V560M486 0V560M654 0V560M790 0V560" stroke="white" stroke-opacity=".06"/>
+  <rect x="34" y="34" width="248" height="175" rx="20" fill="#8EE7C7"/>
+  <rect x="306" y="34" width="154" height="96" rx="20" fill="#FF4D35"/>
+  <rect x="484" y="34" width="382" height="96" rx="20" fill="#17302D"/>
+  <rect x="306" y="154" width="260" height="188" rx="20" fill="#F6C768"/>
+  <rect x="590" y="154" width="276" height="188" rx="20" fill="#49D6A5"/>
+  <rect x="34" y="235" width="248" height="291" rx="20" fill="#17302D"/>
+  <rect x="306" y="366" width="169" height="160" rx="20" fill="#FF4D35"/>
+  <rect x="499" y="366" width="160" height="160" rx="20" fill="#8EE7C7"/>
+  <rect x="683" y="366" width="183" height="160" rx="20" fill="#F0A934"/>
+  <g font-family="Inter, Arial" font-weight="900">
+    <text x="60" y="95" fill="#07100F" font-size="32">BTC</text>
+    <text x="60" y="137" fill="#07100F" font-size="48">+4.8%</text>
+    <text x="331" y="91" fill="white" font-size="28">SOL</text>
+    <text x="331" y="112" fill="white" font-size="18">-2.1%</text>
+    <text x="511" y="91" fill="#8EE7C7" font-size="28">ETH</text>
+    <text x="511" y="112" fill="#EEF7F3" font-size="18">+1.6%</text>
+    <text x="332" y="226" fill="#07100F" font-size="34">AI</text>
+    <text x="332" y="270" fill="#07100F" font-size="44">+9.4%</text>
+    <text x="616" y="226" fill="#07100F" font-size="34">RWA</text>
+    <text x="616" y="270" fill="#07100F" font-size="44">+6.2%</text>
+    <text x="60" y="326" fill="#8EE7C7" font-size="30">DeFi</text>
+    <text x="60" y="366" fill="#EEF7F3" font-size="42">+2.9%</text>
+    <text x="332" y="428" fill="white" font-size="28">MEME</text>
+    <text x="332" y="453" fill="white" font-size="20">-5.7%</text>
+    <text x="526" y="428" fill="#07100F" font-size="28">L2</text>
+    <text x="526" y="453" fill="#07100F" font-size="20">+3.2%</text>
+    <text x="710" y="428" fill="#07100F" font-size="28">GAME</text>
+    <text x="710" y="453" fill="#07100F" font-size="20">+8.1%</text>
+  </g>
+</svg>

@@ -1,13 +1,15 @@
-import { Alert, AlertIcon } from '@chakra-ui/react'
-import React from 'react'
+import { Alert, AlertIcon, AlertTitle, Container } from "@chakra-ui/react";
+import React from "react";
 
 const Error = () => {
-  return <>
-  <Alert status={'error'} position={'fixed'} bottom={'4'} left={'50%'} transform={'translateX(-50%)'} w={'container.lg'}>
-    <AlertIcon />
-    <div>Error in Fetching Data....!</div>
-  </Alert>
-  </>
-}
+  return (
+    <Container maxW="7xl" py="16">
+      <Alert status="error" bg="red.900" color="white" border="1px solid" borderColor="red.400">
+        <AlertIcon />
+        <AlertTitle>Market data is unavailable right now. Please try again in a moment.</AlertTitle>
+      </Alert>
+    </Container>
+  );
+};
 
-export default Error
+export default Error;

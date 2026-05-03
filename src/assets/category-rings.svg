@@ -1,0 +1,13 @@
+<svg width="820" height="560" viewBox="0 0 820 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="820" height="560" rx="34" fill="#0B1816"/>
+  <circle cx="410" cy="280" r="190" stroke="#8EE7C7" stroke-width="24" stroke-dasharray="185 65"/>
+  <circle cx="410" cy="280" r="132" stroke="#FF4D35" stroke-width="22" stroke-dasharray="120 45"/>
+  <circle cx="410" cy="280" r="78" stroke="#F6C768" stroke-width="20" stroke-dasharray="80 32"/>
+  <circle cx="410" cy="280" r="32" fill="#8EE7C7"/>
+  <g font-family="Inter, Arial" font-weight="900">
+    <text x="92" y="143" fill="#8EE7C7" font-size="28">AI</text>
+    <text x="625" y="134" fill="#FF4D35" font-size="28">RWA</text>
+    <text x="96" y="430" fill="#F6C768" font-size="28">DeFi</text>
+    <text x="612" y="430" fill="#8EE7C7" font-size="28">Gaming</text>
+  </g>
+</svg>
