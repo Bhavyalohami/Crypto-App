@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.js": "/Crypto-App/static/js/main.6491f0bf.js",
+    "static/media/hero-sentinel.svg": "/Crypto-App/static/media/hero-sentinel.26ada30b141ad3b373a8a2c638bcfb78.svg",
+    "static/media/market-heatmap.svg": "/Crypto-App/static/media/market-heatmap.be88ed992a6017c4c9d3bafdb1ea79bd.svg",
+    "static/media/portfolio-console.svg": "/Crypto-App/static/media/portfolio-console.7fe3810ee616d1f29df40ff0f5a6a977.svg",
+    "static/media/exchange-vault.svg": "/Crypto-App/static/media/exchange-vault.236854bbafdf0fc0b817c0d6a3ae6d2a.svg",
+    "index.html": "/Crypto-App/index.html",
+    "static/media/learning-orbit.svg": "/Crypto-App/static/media/learning-orbit.7e212d0f9b5d732584bd115dc54dc7f7.svg",
+    "static/media/compare-grid.svg": "/Crypto-App/static/media/compare-grid.6211b7f19fc8391be1e727468fa1205a.svg",
+    "static/media/category-rings.svg": "/Crypto-App/static/media/category-rings.c0ac060f4b593f9be48eb6dd98897f00.svg",
+    "static/media/xcrypto-logo.svg": "/Crypto-App/static/media/xcrypto-logo.cedaffcefca9d24a0a372c3a92a7ca83.svg",
+    "main.6491f0bf.js.map": "/Crypto-App/static/js/main.6491f0bf.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.6491f0bf.js"
+  ]
+}

@@ -1,0 +1,20 @@
+<svg width="820" height="560" viewBox="0 0 820 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="820" height="560" rx="34" fill="#0B1816"/>
+  <rect x="54" y="56" width="712" height="448" rx="24" fill="#101615" stroke="white" stroke-opacity=".14"/>
+  <circle cx="246" cy="280" r="136" stroke="#8EE7C7" stroke-width="38"/>
+  <path d="M246 144A136 136 0 0 1 372 331" stroke="#FF4D35" stroke-width="38" stroke-linecap="round"/>
+  <path d="M136 360A136 136 0 0 1 178 172" stroke="#F6C768" stroke-width="38" stroke-linecap="round"/>
+  <circle cx="246" cy="280" r="72" fill="#0B1816"/>
+  <text x="197" y="273" fill="white" font-family="Inter, Arial" font-size="20" font-weight="800">VALUE</text>
+  <text x="177" y="309" fill="#8EE7C7" font-family="Inter, Arial" font-size="34" font-weight="900">$7.7K</text>
+  <g font-family="Inter, Arial" font-weight="800">
+    <rect x="455" y="128" width="230" height="64" rx="14" fill="#17302D"/>
+    <rect x="455" y="218" width="230" height="64" rx="14" fill="#17302D"/>
+    <rect x="455" y="308" width="230" height="64" rx="14" fill="#17302D"/>
+    <rect x="455" y="398" width="230" height="64" rx="14" fill="#17302D"/>
+    <text x="482" y="167" fill="#EEF7F3" font-size="24">BTC 45%</text>
+    <text x="482" y="257" fill="#EEF7F3" font-size="24">ETH 30%</text>
+    <text x="482" y="347" fill="#EEF7F3" font-size="24">SOL 15%</text>
+    <text x="482" y="437" fill="#EEF7F3" font-size="24">CASH 10%</text>
+  </g>
+</svg>
